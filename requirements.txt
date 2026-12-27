@@ -1,0 +1,5 @@
+numpy==2.2.6
+matplotlib==3.10.3
+pillow==13.0.0
+faiss-cpu==1.11.0
+notebook
